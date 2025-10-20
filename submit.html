@@ -1,0 +1,42 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Submit a Problem</title>
+  <link rel="stylesheet" href="styles.css">
+</head>
+<body class="submit-page">
+
+  <!-- Dynamic Marquee -->
+  <div class="marquee-container">
+    <div class="marquee">
+      Submit your issues safely • Track updates easily • Government is listening to citizens
+    </div>
+  </div>
+
+  <!-- Navbar -->
+  <header class="navbar">
+    <h1>Submit a Problem</h1>
+    <nav>
+      <a href="index.html">Home</a>
+      <a href="#" onclick="logoutUser()">Logout</a>
+    </nav>
+  </header>
+
+  <!-- Problem Submission Form -->
+  <div class="card submit-card">
+    <h2>Enter Problem Details</h2>
+    <input type="text" id="problemTitle" placeholder="Problem Title">
+    <textarea id="problemDesc" placeholder="Describe your issue..." rows="5"></textarea>
+    <button onclick="submitProblem()">Submit Problem</button>
+  </div>
+
+  <!-- Problems List -->
+  <section id="problemsList"></section>
+
+  <!-- JS Scripts -->
+  <script src="auth.js"></script>
+  <script src="main.js"></script>
+</body>
+</html>

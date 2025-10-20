@@ -1,0 +1,212 @@
+:root {
+  --primary: #0056b3;
+  --accent: #ffc107;
+  --light-bg: #f5f7fa;
+  --radius: 12px;
+  --glass-bg: rgba(255, 255, 255, 0.65);
+}
+
+/* ------------------- Global ------------------- */
+body {
+  margin: 0;
+  font-family: 'Segoe UI', Roboto, sans-serif;
+  background-color: var(--light-bg);
+  color: #333;
+}
+
+a {
+  text-decoration: none;
+}
+
+/* ------------------- Navbar ------------------- */
+.navbar {
+  background-color: var(--primary);
+  color: white;
+  padding: 1rem 2rem;
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+  flex-wrap: wrap;
+}
+
+.navbar a {
+  color: white;
+  text-decoration: none;
+  margin-left: 15px;
+  font-weight: bold;
+}
+
+/* ------------------- Hero Section ------------------- */
+.hero {
+  text-align: center;
+  padding: 6rem 2rem;
+  background: linear-gradient(to right, #0066cc, #0099ff);
+  color: white;
+}
+
+.hero .btn {
+  display: inline-block;
+  background: var(--accent);
+  color: black;
+  padding: 0.8rem 1.6rem;
+  border-radius: var(--radius);
+  text-decoration: none;
+  font-weight: bold;
+  margin-top: 1rem;
+}
+
+/* ------------------- Glass Card ------------------- */
+.card {
+  background: var(--glass-bg);
+  backdrop-filter: blur(12px);
+  border-radius: var(--radius);
+  padding: 2rem;
+  box-shadow: 0 6px 20px rgba(0,0,0,0.2);
+  margin: 1rem 0;
+  text-align: center;
+  transition: 0.3s ease;
+}
+
+.card:hover {
+  transform: translateY(-3px);
+  box-shadow: 0 10px 25px rgba(0,0,0,0.3);
+}
+
+.card input,
+.card textarea {
+  width: 100%;
+  margin: 0.5rem 0;
+  padding: 0.8rem 1rem;
+  border-radius: var(--radius);
+  border: 1px solid rgba(0,0,0,0.2);
+  font-size: 1rem;
+  background: rgba(255, 255, 255, 0.85);
+}
+
+.card textarea {
+  resize: vertical;
+}
+
+.card button {
+  width: 100%;
+  padding: 0.9rem;
+  margin-top: 1rem;
+  border: none;
+  border-radius: var(--radius);
+  background: var(--primary);
+  color: white;
+  font-size: 1.1rem;
+  font-weight: bold;
+  cursor: pointer;
+  transition: 0.3s ease;
+}
+
+.card button:hover {
+  background: #004494;
+  transform: translateY(-2px);
+}
+
+/* ------------------- Login/Register Backgrounds ------------------- */
+body.login-page {
+  background: url('https://tse4.mm.bing.net/th/id/OIP.yoqnM-LOfqFrYrJ8ERcDQgHaEO?pid=Api&P=0&h=180') no-repeat center center/cover;
+  min-height: 100vh;
+  display: flex;
+  justify-content: center;
+  align-items: center;
+}
+
+body.register-page {
+  background: url('https://tse4.mm.bing.net/th/id/OIP.E0MlGPKTe4-uNyc4bqjfFAHaFi?pid=Api&P=0&h=180') no-repeat center center/cover;
+  min-height: 100vh;
+  display: flex;
+  justify-content: center;
+  align-items: center;
+}
+
+/* ------------------- Submit Page ------------------- */
+body.submit-page {
+  background: url('https://tse1.mm.bing.net/th/id/OIP.hsZ_9XehhL1YhISGBchnngHaEK?pid=Api&P=0&h=180') no-repeat center center/cover;
+  min-height: 100vh;
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+  padding-top: 2rem;
+}
+
+.submit-card {
+  background: var(--glass-bg);
+  backdrop-filter: blur(12px);
+  border-radius: 16px;
+  border: 1px solid rgba(255, 255, 255, 0.4);
+  padding: 2rem;
+  width: 90%;
+  max-width: 500px;
+  box-shadow: 0 8px 25px rgba(0, 0, 0, 0.25);
+  text-align: center;
+  margin-bottom: 2rem;
+  animation: slideDown 0.7s ease;
+}
+
+.submit-card h2 {
+  margin-bottom: 1.5rem;
+  font-size: 1.8rem;
+  color: var(--primary);
+}
+
+#problemsList {
+  width: 90%;
+  max-width: 700px;
+  margin-bottom: 3rem;
+}
+
+#problemsList .card {
+  background: var(--glass-bg);
+  backdrop-filter: blur(10px);
+  border-radius: 16px;
+  padding: 1.5rem;
+  margin: 1rem 0;
+}
+
+/* ------------------- Marquee ------------------- */
+.marquee-container {
+  width: 100%;
+  background: var(--primary);
+  overflow: hidden;
+  white-space: nowrap;
+  box-sizing: border-box;
+}
+
+.marquee {
+  display: inline-block;
+  padding-left: 100%;
+  animation: marquee 15s linear infinite;
+  color: white;
+  font-weight: bold;
+  font-size: 1rem;
+}
+
+@keyframes marquee {
+  0% { transform: translateX(0%); }
+  100% { transform: translateX(-100%); }
+}
+
+/* ------------------- Animations ------------------- */
+@keyframes slideDown {
+  0% { opacity: 0; transform: translateY(-20px); }
+  100% { opacity: 1; transform: translateY(0); }
+}
+
+/* ------------------- Responsive ------------------- */
+@media (max-width: 600px) {
+  .submit-card, .card {
+    padding: 1.5rem;
+  }
+
+  .submit-card h2 {
+    font-size: 1.5rem;
+  }
+
+  .marquee {
+    font-size: 0.9rem;
+  }
+}
